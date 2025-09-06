@@ -4,6 +4,10 @@
     margin: 0;
 }
 
+body {
+    background: rgb(24, 24, 46);
+}
+
 .container {
     max-width: 1224px;
     width: 90%;
@@ -13,6 +17,8 @@
 
 .title {
     font-size: 20px;
+    color: white;
+    font-weight: 600;
     text-transform: uppercase;
     margin-bottom: 20px;
 }
